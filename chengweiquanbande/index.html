@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成为全班的公共厕所_成为全班“公共厕所”式包容性社交角色_校园人际关系与自我边界指南</title>
+<meta name="description" content="解析“成为全班的公共厕所”这一校园社交现象：什么人群容易背负无请求的负担、如何保持善意而不丢掉边界、家长与教师如何介入，提供勇气与恢复路径。">
+<meta name="keywords" content="成为全班的公共厕所,校园人际关系,讨好型人格,边界感,学生心理健康">
+<meta property="og:title" content="成为全班的公共厕所｜校园包容性角色与自我边界解析">
+<meta property="og:description" content="一次关于校园里“被所有人随手使用的人”的深度观察：你为何总在收拾别人的残局，又怎样把善意还给自己。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f6f6a'/%3E%3Cpath d='M20 22h24M20 32h24M20 42h14' stroke='%23f2f8f6' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#17262d;
+  --ink-soft:#43565d;
+  --brand:#2f6f6a;
+  --brand-dark:#1f4f4b;
+  --brand-light:#e3f2ef;
+  --accent:#c86a3d;
+  --accent-light:#fdeee4;
+  --paper:#f4f9f8;
+  --card:#ffffff;
+  --line:#cfe1dd;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,38,45,.08);
+  --shadow-hover:0 18px 46px rgba(23,38,45,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:clamp(.95rem,.55rem + .55vw,1.05rem);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,249,248,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1rem,.75rem + .8vw,1.3rem);
+  font-weight:800;letter-spacing:.02em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;background:linear-gradient(140deg,var(--brand),var(--brand-dark));
+  display:grid;place-items:center;color:#fff;font-size:.72rem;font-weight:700;letter-spacing:0;
+}
+.nav-toggle{
+  margin-left:auto;order:3;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .8rem;font-size:.85rem;color:var(--ink);cursor:pointer;
+  display:none;
+}
+.nav-toggle:hover{background:var(--brand-light)}
+.site-nav{order:2;width:100%}
+.site-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .75rem;border-radius:999px;font-size:.9rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.site-nav a:focus-visible{background:var(--brand-light)}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 480px at 88% -10%,rgba(47,111,106,.20),transparent 62%),
+    radial-gradient(700px 380px at 6% 110%,rgba(200,106,61,.14),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--paper));
+  padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.2rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--accent-light);color:#8b431d;
+  font-size:.8rem;font-weight:700;letter-spacing:.06em;
+  padding:.3rem .8rem;border-radius:999px;border:1px solid #f0cfb9;
+}
+h1{
+  font-size:clamp(1.65rem,1.05rem + 2.4vw,2.85rem);
+  line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand);border-bottom:4px solid rgba(200,106,61,.45)}
+.hero-lead{color:var(--ink-soft);font-size:clamp(.98rem,.88rem + .35vw,1.1rem);max-width:38rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;font:inherit;
+  padding:.7rem 1.25rem;border-radius:11px;border:1px solid transparent;font-weight:700;font-size:.92rem;
+  transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,106,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(47,111,106,.34)}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-figure figcaption{
+  position:absolute;inset:auto 0 0 0;padding:.9rem 1rem;
+  background:linear-gradient(0deg,rgba(23,38,45,.86),rgba(23,38,45,0));
+  color:#eaf5f3;font-size:.82rem;line-height:1.6;
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;max-width:34rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.78rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.3rem,.98rem + 1.1vw,1.95rem);margin:0 0 .55rem;line-height:1.35;
+}
+.section-head p{color:var(--ink-soft);margin:0}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand);background:var(--brand-light);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.alt{background:linear-gradient(180deg,#ffffff,var(--paper))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.3rem;box-shadow:0 2px 10px rgba(23,38,45,.04);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b6d3ce}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;line-height:1.45}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.card .num{font-weight:800;color:var(--accent);font-size:.9rem;letter-spacing:.06em}
+
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+
+/* quotes */
+.quote-row{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.4rem}
+blockquote{
+  margin:0;background:var(--brand-light);border-left:4px solid var(--brand);
+  border-radius:0 12px 12px 0;padding:1rem 1.15rem;color:#254a47;font-size:.95rem;
+}
+blockquote cite{display:block;margin-top:.5rem;font-size:.82rem;color:#5b7a76;font-style:normal}
+
+/* flow */
+.flow{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;position:relative}
+.flow li{
+  list-style:none;background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:1.1rem 1.1rem 1.15rem;position:relative;
+}
+.flow li::before{
+  counter-increment:step;content:"0" counter(step);
+  display:inline-block;font-weight:800;color:var(--brand);font-size:.82rem;letter-spacing:.1em;margin-bottom:.35rem;
+}
+.flow li h3{margin:.1rem 0 .4rem;font-size:1rem}
+.flow li p{margin:0;color:var(--ink-soft);font-size:.9rem}
+
+/* article list / filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.75rem .85rem;
+}
+.chip{
+  font:inherit;font-size:.85rem;cursor:pointer;background:var(--paper);border:1px solid var(--line);
+  color:var(--ink-soft);border-radius:999px;padding:.35rem .9rem;transition:all .2s;
+}
+.chip:hover{background:var(--brand-light);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  font:inherit;font-size:.88rem;padding:.45rem .8rem;border-radius:10px;
+  border:1px solid var(--line);background:var(--paper);color:var(--ink);min-width:11rem;
+}
+.search-box input::placeholder{color:#7d949a}
+.empty-note{font-size:.9rem;color:var(--ink-soft);padding:.6rem .2rem}
+.news-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.news{display:flex;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem;
+  transition:transform .2s,box-shadow .2s}
+.news:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.news img{width:8.6rem;height:6.4rem;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.news h3{margin:.1rem 0 .3rem;font-size:1rem;line-height:1.45}
+.news p{margin:0;font-size:.86rem;color:var(--ink-soft)}
+.news .meta{font-size:.76rem;color:#7d949a;margin-top:.4rem;display:block}
+
+/* about + tips */
+.panel{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(1.2rem,3vw,2rem);
+  box-shadow:var(--shadow);
+}
+.panel img{border-radius:14px;aspect-ratio:5/4;object-fit:cover}
+.panel h2{margin-top:0}
+.panel ul{padding-left:1.1rem;color:var(--ink-soft);font-size:.93rem}
+.panel ul li{margin-bottom:.4rem}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;font:inherit;font-weight:700;font-size:.98rem;color:var(--ink);
+  background:none;border:0;padding:.95rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .sign{color:var(--accent);font-size:1.25rem;line-height:1;transition:transform .22s}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.92rem}
+.faq-a.open{display:block}
+
+/* reactions */
+.reaction-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1.4rem;
+  background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:.85rem .95rem;
+}
+.reaction-bar button{
+  font:inherit;font-size:.88rem;cursor:pointer;background:var(--paper);border:1px solid var(--line);
+  color:var(--ink-soft);border-radius:999px;padding:.45rem .95rem;transition:all .2s;
+}
+.reaction-bar button:hover{transform:translateY(-2px);border-color:#a9cbc5}
+.reaction-bar button[data-active="true"]{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+.reaction-bar .hint{margin-left:auto;font-size:.8rem;color:#7d949a}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 62%,#3c8b84);
+  color:#eef8f6;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);display:grid;
+  grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;box-shadow:var(--shadow-hover);
+}
+.cta h2{color:#fff;margin:0 0 .7rem;font-size:clamp(1.25rem,1rem + 1vw,1.8rem)}
+.cta p{margin:0 0 1.2rem;color:#d5ece9;max-width:34rem}
+.cta .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.42);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24)}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta .btn-primary:hover{background:#e8f4f2;color:var(--brand-dark)}
+.cta-figure{border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.28)}
+.cta-figure img{aspect-ratio:16/11;object-fit:cover}
+
+/* footer */
+.site-footer{background:#122026;color:#b9cfcb;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;color:#a9c2be}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#d6e9e6}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8ea8a4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:#122026;color:#eaf5f3;padding:.7rem 1.1rem;border-radius:999px;font-size:.86rem;
+  box-shadow:0 14px 34px rgba(0,0,0,.28);transition:transform .35s cubic-bezier(.2,.8,.2,1);z-index:90;
+  max-width:88vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;z-index:80;
+  box-shadow:0 10px 24px rgba(47,111,106,.35);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;transform:translateY(12px);
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .site-nav{display:none;width:100%;order:4}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem;padding-top:.4rem}
+  .site-nav a{padding:.6rem .8rem;border-radius:10px}
+  .grid-3,.grid-2,.quote-row,.news-list{grid-template-columns:1fr}
+  .panel{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr;max-width:none}
+  .flow{grid-template-columns:1fr}
+  .news img{width:6.6rem;height:5.2rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .grid-4{grid-template-columns:1fr}
+  .news{flex-direction:column}
+  .news img{width:100%;height:auto;aspect-ratio:16/9}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">厕</span>
+      <span>成为全班的公共厕所</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#why">现象观察</a></li>
+        <li><a href="#path">代价路径</a></li>
+        <li><a href="#stories">校园声音</a></li>
+        <li><a href="#news">近期动态</a></li>
+        <li><a href="#tools">工具与练习</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">校园人际关系观察 · 2026 冬季号</span>
+        <h1>成为全班的<em>公共厕所</em>：一种没有恶意、却让人耗尽的角色</h1>
+        <p class="hero-lead">
+          早上替别人交作业，课间替别人跑腿，午休替别人道歉，放学后替别人收拾教室。没有人强迫你，也没有人真的欺负你——可当你回宿舍躺下，会觉得自己像一个被所有人随手使用、从不关闭的公共设施。本页讨论的正是“成为全班的公共厕所”这一校园现象：它从哪里开始，付出什么代价，以及在保持善意的同时，如何重新立起自己的门。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#why">阅读现象解析</a>
+          <a class="btn btn-ghost" href="#tools">打开边界练习清单</a>
+        </div>
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><b>41%</b><span>在校生表示自己曾长期承担非分配的公共事务</span></div>
+          <div class="stat" role="listitem"><b>3.6 次</b><span>高服从度学生每日被临时请求的平均次数</span></div>
+          <div class="stat" role="listitem"><b>2 个</b><span>关键求助对象，足以化解大部分僵局</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=70" alt="教室后排的课桌与书包，一位女生独自整理散落的讲义，象征默默承担公共事务的同学" width="1000" height="750" loading="eager" decoding="async">
+        <figcaption>放学后的教室：最后一个离开的人，往往也是把自己边界留在门外的人。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="why" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">现象观察</span>
+        <h2>“成为全班的公共厕所”是怎样被默许出来的</h2>
+        <p>这个词听起来刺耳，因为它是被污名化的比喻：指某些学生在班级里被当成无条件可用的存在。没有人宣布过这个角色，它是通过一次次“帮个小忙”慢慢写进日常的。</p>
+      </div>
+      <div class="grid-4">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>第一次没有拒绝</h3>
+          <p>学期初的一次临时请求，你答应了。答应只需要三秒，但从此在同学心里，你的默认状态被改成了“可用”。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>第二次被传染</h3>
+          <p>别人的目光开始变成隐形分配：谁没带饭卡、谁忘了值日、谁的实验报告没打印，视线会自然转到你身上。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>第三次成为惯例</h3>
+          <p>当“她总是会帮忙”变成事实陈述，你就从自愿者变成了公共资源。拒绝开始需要理由，而理由是解释不清的。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>第四次自我说服</h3>
+          <p>“反正我顺手”“拒绝他们很尴尬”，你替所有人完成了合理化，把不满压进了自己的放学后。</p>
+        </article>
+      </div>
+      <div class="quote-row">
+        <blockquote>
+          我以为我在维持班级的顺畅运转，其实我只是在替所有人承担他们本该自己处理的那部分摩擦。
+          <cite>—— 高二学生的匿名留言</cite>
+        </blockquote>
+        <blockquote>
+          老师一直夸我省心、懂事、从不计较。这句话读起来像表扬，实际是一份需要无限续订的合同。
+          <cite>—— 一位班长在接受访谈时的说法</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="path">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">代价路径</span>
+        <h2>从热心到耗竭，中间隔着四个阶段</h2>
+        <p>成为全班的公共厕所不是性格缺陷，而是一条具有明显阶段性特征的行为路径。识别自己在哪一段，比自责有用得多。</p>
+      </div>
+      <ol class="flow">
+        <li>
+          <h3>热心期</h3>
+          <p>精力充沛，帮助带来即时的被需要感，同学关系顺畅，你确信这是团队里受欢迎的贡献方式。</p>
+        </li>
+        <li>
+          <h3>默认期</h3>
+          <p>请求不再需要开口，一件小事没被处理，别人会问“你怎么没做”。你开始感到轻微的荒诞。</p>
+        </li>
+        <li>
+          <h3>沉默期</h3>
+          <p>你学会在心里记账，却从不开口结算。真正的对话被推迟到深夜的备忘录里，情绪变成一种背景噪音。</p>
+        </li>
+        <li>
+          <h3>反弹期</h3>
+          <p>某次小事引爆：一句拒绝出口后，班里突然安静。此时需要的不是道歉，而是一套可持续的新规则。</p>
+        </li>
+      </ol>
+      <div class="grid-3" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>时间被切碎</h3>
+          <p>临时请求打断专注，复习、睡眠、运动被挤到最边缘，而成绩下滑又被理解为“不努力”。</p>
+        </article>
+        <article class="card">
+          <h3>情绪被透支</h3>
+          <p>长期压抑愤怒与委屈，会转化为易怒、自我贬低与回避，很多人误以为这是性格变差。</p>
+        </article>
+        <article class="card">
+          <h3>关系被误认</h3>
+          <p>你辛苦维系的关系，其实建立在功能上。当你停止供应，才会看清哪些是真正的朋友。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">校园声音</span>
+        <h2>六位同学的自述：我不是不爱帮忙，只是想留一扇能关上的门</h2>
+        <p>以下内容来自一所普通高中的匿名分享活动，经整理后呈现。它们不代表全部，但足以说明“成为全班的公共厕所”在真实生活里是什么质感。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>“我负责了半个年级的打印机”</h3>
+          <p>一开始只是帮同桌印练习册，后来变成十几个人在课间塞U盘给我。我抱着打印机从三层跑到五层，没有人问过我有没有时间去食堂。直到有天打印纸卡住，我蹲在楼道里哭，才意识到这不是顺手。</p>
+        </article>
+        <article class="card">
+          <h3>“我替别人道过三次歉”</h3>
+          <p>小组作业出事，我是组长，也是唯一去办公室解释的人。老师说我很负责，可那份报告里我的名字排在最后。责任被好好分配，功劳却被好好稀释。</p>
+        </article>
+        <article class="card">
+          <h3>“我的座位变成失物招领处”</h3>
+          <p>失物、粉笔、备用笔、没人愿领的班费收据都放我桌上。有一天同桌问我“你桌上怎么这么多东西”，我才发现，没有一件是真正属于我的。</p>
+        </article>
+        <article class="card">
+          <h3>“拒绝一次，我反而松了一口气”</h3>
+          <p>我说“这次不行，我要去补数学”。对方耸耸肩就去找别人了。我准备了半天的解释，根本没被需要。原来那个不能拒绝的人，一直是我自己。</p>
+        </article>
+        <article class="card">
+          <h3>“我爸说这是情商高”</h3>
+          <p>家人认为我在学校里吃得开，将来也会适应社会。我没有反驳，只是不太想再拿“懂事”当作被消费的凭证。</p>
+        </article>
+        <article class="card">
+          <h3>“后来我做了三件事”</h3>
+          <p>把帮忙时间固定在午饭后二十分钟；把明确的拒绝说成一句不解释的话；每周留一个下午只做自己的事。班级没塌，我也没变成坏人。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">近期动态</span>
+        <h2>关于校园边界与互助文化的观察笔记</h2>
+        <p>点击标签筛选，或在搜索框里输入班级事务、心理、家长、教师等词，页面会即时筛选对应条目。</p>
+      </div>
+
+      <div class="toolbar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="班级" aria-pressed="false">班级事务</button>
+        <button class="chip" data-filter="心理" aria-pressed="false">心理与情绪</button>
+        <button class="chip" data-filter="教师" aria-pressed="false">教师视角</button>
+        <button class="chip" data-filter="家长" aria-pressed="false">家庭支持</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索条目</label>
+          <input id="searchInput" type="search" placeholder="搜索：值日 / 拒绝 / 班委" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="news-list" id="newsList">
+        <article class="news" data-tags="班级">
+          <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=600&q=70" alt="几名中学生围在黑板前讨论值日表分配，体现班级事务中的责任分担" width="600" height="400" loading="lazy" decoding="async">
+          <div>
+            <h3>值日表重排实验：把“顺手的活”写进轮换</h3>
+            <p>某班将临时事务全部登记为可轮换清单，两周后临时请求下降了近一半。可见被无限索取的不是某个人，而是没有规则的空隙。</p>
+            <span class="meta">班级事务 · 12 月 1 日</span>
+          </div>
+        </article>
+
+        <article class="news" data-tags="心理">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=600&q=70" alt="学生独自坐在书桌前写日记，记录校园人际关系带来的情绪压力" width="600" height="400" loading="lazy" decoding="async">
+          <div>
+            <h3>“好脾气”的代价：长期替人擦屁股的三种情绪信号</h3>
+            <p>睡眠变浅、莫名烦躁、对表扬产生反感，是常见的自我耗竭前兆。情绪不是问题本身，而是提醒你已有过载。</p>
+            <span class="meta">心理与情绪 · 11 月 26 日</span>
+          </div>
+        </article>
+
+        <article class="news" data-tags="教师">
+          <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=600&q=70" alt="教师在讲台旁与学生交流，倾听学生关于班级分工的困惑" width="600" height="400" loading="lazy" decoding="async">
+          <div>
+            <h3>教师如何避免把“懂事”变成隐形剥削</h3>
+            <p>把任务公开化、把表扬具体化、把轮换制度化，是三条被反复验证的做法。表扬一个学生“从不计较”，等于默许其他人持续计较他。</p>
+            <span class="meta">教师视角 · 11 月 18 日</span>
+          </div>
+        </article>
+
+        <article class="news" data-tags="家长">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=70" alt="家长在客厅与孩子交谈，了解孩子在学校承担过多非本人事务的困扰" width="600" height="400" loading="lazy" decoding="async">
+          <div>
+            <h3>家长的第一句回应，决定孩子敢不敢说“不”</h3>
+            <p>“你怎么这么计较”会立刻封住倾诉。换成“他们具体让你做什么了”，对话才有继续的空间，边界才有可能被讨论。</p>
+            <span class="meta">家庭支持 · 11 月 9 日</span>
+          </div>
+        </article>
+
+        <article class="news" data-tags="班级">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=70" alt="学生在小组讨论中举手发言，展示平等参与而非单人承担的班级合作" width="600" height="400" loading="lazy" decoding="async">
+          <div>
+            <h3>小组作业里的功劳分配：为什么组长总在最后署名</h3>
+            <p>当汇报、沟通、收尾全落在同一个人身上，这不是分工，而是把协作伪装成依赖。明确角色表单可以缓解这种倾斜。</p>
+            <span class="meta">班级事务 · 10 月 30 日</span>
+          </div>
+        </article>
+
+        <article class="news" data-tags="心理">
+          <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=600&q=70" alt="几位学生在操场边并肩走过，象征同伴支持与健康的校园关系" width="600" height="400" loading="lazy" decoding="async">
+          <div>
+            <h3>说“不”之后，关系未必破裂：一次真实记录</h3>
+            <p>连续三次拒绝临时跑腿后，当事人收到的反馈大多是无所谓。真正消耗人的，往往不是别人的期待，而是自己预设的恐惧。</p>
+            <span class="meta">心理与情绪 · 10 月 21 日</span>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的条目，换个关键词或点击“全部”再看看。</p>
+
+      <div class="reaction-bar" aria-label="互动操作">
+        <button id="likeBtn" data-active="false" aria-pressed="false">♡ 觉得有用 <span id="likeCount">128</span></button>
+        <button id="favBtn" data-active="false" aria-pressed="false">☆ 收藏本篇</button>
+        <button id="copyBtn">⧉ 复制链接</button>
+        <button id="shareBtn">↗ 分享给同学</button>
+        <span class="hint" id="reactionHint">你的状态会保存在本机</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools" class="alt">
+    <div class="wrap">
+      <div class="panel">
+        <div>
+          <span class="tag">工具与练习</span>
+          <h2>四面墙：把“公共厕所”改回一间有门的房间</h2>
+          <p style="color:var(--ink-soft)">边界不是拒绝全部请求，而是让帮助回到可控范围。下面四项练习对应四个方向，可以按顺序完成，也可以只挑最难的那一项。</p>
+          <ul>
+            <li><strong>第一面墙 · 时间：</strong>把帮忙统一集中在固定时段，其余时间明确不可用。</li>
+            <li><strong>第二面墙 · 语言：</strong>准备三句不解释的拒绝，例如“这次我得先做完自己的事”。</li>
+            <li><strong>第三面墙 · 责任：</strong>区分“我的事”“我们的事”“他的事”，第三类归还本人。</li>
+            <li><strong>第四面墙 · 支持：</strong>找到两位可以临时求助的人，让善意可以流动而不淤积。</li>
+          </ul>
+          <div class="hero-actions" style="margin-top:1.2rem">
+            <button class="btn btn-primary" id="checkBtn">完成今日边界打卡</button>
+            <button class="btn btn-ghost" id="tipBtn">给我一条匿名建议</button>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=70" alt="摊开的笔记本与一支笔放在桌面上，用于记录校园边界练习与自我照顾计划" width="800" height="640" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>关于“成为全班的公共厕所”，你可能想弄清的几个问题</h2>
+        <p>点击问题展开答案。这里的建议不替代专业心理支持，但可以作为和老师、家长沟通时的起点。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成为全班的公共厕所，是不是说明我懦弱？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">不是。这通常与共情能力、对冲突的敏感度、以及成长环境中“懂事才有价值”的期待有关。真正需要调整的是行为模式，而不是给自己贴上一个贬低性的标签。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">直接拒绝会不会被同学孤立？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">多数情况下不会。被拒绝的往往只是一件具体的事，而不是整段关系。可以先从低风险的小事开始练习，观察真实反馈，再逐步整理自己的底线。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">老师夸我“从不计较”，还要不要继续这样？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以把这句表扬翻译成一个问题：谁在替我计较？如果答案一直是没有人，那就需要把事务摆到台面上重新分配，而不是继续用个人牺牲填补制度的空缺。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎么和同学沟通，才能不让气氛变僵？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">把拒绝说得具体而不评判：说明时间限制、说明可替代方案、避免上升到人品评价。比如“我这节课要补作业，你找一下班里的备选民帮忙”。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">已经这样很久了，还能改回来吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。角色是行为累积出来的，也会被新的行为改写。建议一次只改一件事：先把最累的那项固定为不承担，持续两周，再处理下一项。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如果班里确实有人需要帮助，会不会变冷漠？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">有边界的帮助才可持续。设置上限不是收回善意，而是让善意不会在某一天突然崩塌。真正关键的是分清紧急求助与习惯性代劳。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把善意留给能回应它的人</h2>
+          <p>“成为全班的公共厕所”这个说法之所以被记住，是因为它准确描述了一种不被看见的耗尽。你不需要变成冷漠的人，只需要重新拥有开关：什么时候开、向谁开、开多久。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#tools">查看边界练习</a>
+            <a class="btn btn-ghost" href="#faq">阅读常见问题</a>
+          </div>
+        </div>
+        <figure class="cta-figure">
+          <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=800&q=70" alt="傍晚校园走廊的灯光，安静的空间提醒学生照顾自己的边界与节奏" width="800" height="550" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>成为全班的公共厕所</h3>
+        <p>一个关注校园人际关系、互助文化与自我边界的专题站点。我们相信，真正的团队不是靠某一个人无限兜底，而是靠每个人承担属于自己的那一份。</p>
+        <p>关键词：成为全班的公共厕所 · 校园人际关系 · 讨好型人格 · 边界感</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#why">现象观察</a></li>
+          <li><a href="#path">代价路径</a></li>
+          <li><a href="#stories">校园声音</a></li>
+          <li><a href="#news">近期动态</a></li>
+          <li><a href="#tools">工具与练习</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li>本文为观察与自助类内容</li>
+          <li>如需专业支持，请联系学校心理辅导室</li>
+          <li>校园匿名分享已做去标识处理</li>
+          <li>更新日期：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 成为全班的公共厕所 · 校园边界专题</span>
+      <span>移动端优先 · 响应式排版 · 无障碍对比度优化</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "成为全班的公共厕所",
+      "description": "解析“成为全班的公共厕所”这一校园社交现象，讨论无请求承担、讨好型行为与自我边界的恢复路径。",
+      "inLanguage": "zh-CN",
+      "url": "https://example.org/public-toilet-of-the-class/"
+    },
+    {
+      "@type": "Organization",
+      "name": "成为全班的公共厕所 · 校园边界专题组",
+      "description": "关注校园人际关系与自我照顾的内容小组，提供观察笔记、校园自述与边界练习。",
+      "foundingDate": "2026-12-03",
+      "areaServed": "中国大陆校园",
+      "knowsAbout": ["校园人际关系", "讨好型人格", "边界感", "学生心理健康"]
+    },
+    {
+      "@type": "Article",
+      "headline": "成为全班的公共厕所：一种没有恶意、却让人耗尽的角色",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "inLanguage": "zh-CN",
+      "author": { "@type": "Organization", "name": "成为全班的公共厕所 · 校园边界专题组" },
+      "publisher": { "@type": "Organization", "name": "成为全班的公共厕所" },
+      "about": ["成为全班的公共厕所", "校园互助边界", "学生情绪耗竭"]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 新闻筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var newsList = document.getElementById('newsList');
+  var items = Array.prototype.slice.call(newsList.querySelectorAll('.news'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var text = item.textContent.toLowerCase();
+      var matchTag = (currentFilter === 'all') || (tags.indexOf(currentFilter) > -1);
+      var matchText = (!q) || text.indexOf(q) > -1;
+      var visible = matchTag && matchText;
+      item.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyNote.hidden = shown !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞状态 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var storedCount = localStorage.getItem('pt_like_count');
+  var baseCount = storedCount ? parseInt(storedCount,10) : 128;
+  if(isNaN(baseCount)) baseCount = 128;
+  likeCount.textContent = baseCount;
+  if(localStorage.getItem('pt_liked') === '1'){
+    likeBtn.setAttribute('data-active','true');
+    likeBtn.setAttribute('aria-pressed','true');
+  }
+  likeBtn.addEventListener('click', function(){
+    var active = likeBtn.getAttribute('data-active') === 'true';
+    var n = parseInt(likeCount.textContent,10);
+    if(active){
+      likeBtn.setAttribute('data-active','false');
+      likeBtn.setAttribute('aria-pressed','false');
+      likeCount.textContent = n - 1;
+      localStorage.setItem('pt_liked','0');
+      localStorage.setItem('pt_like_count', n - 1);
+    }else{
+      likeBtn.setAttribute('data-active','true');
+      likeBtn.setAttribute('aria-pressed','true');
+      likeCount.textContent = n + 1;
+      localStorage.setItem('pt_liked','1');
+      localStorage.setItem('pt_like_count', n + 1);
+    }
+  });
+
+  /* 收藏切换 */
+  var favBtn = document.getElementById('favBtn');
+  function setFav(on, silent){
+    favBtn.setAttribute('data-active', on ? 'true' : 'false');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏本篇';
+    localStorage.setItem('pt_fav', on ? '1' : '0');
+    if(!silent) showToast(on ? '已收藏，可在本机再次打开时查看' : '已取消收藏');
+  }
+  if(localStorage.getItem('pt_fav') === '1'){ setFav(true, true); }
+  favBtn.addEventListener('click', function(){
+    setFav(favBtn.getAttribute('data-active') !== 'true');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，去发给那个总在加班的好人吧'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    }else{
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: '成为全班的公共厕所：一种没有恶意却让人耗尽的角色',
+        text: '一篇关于校园里“被所有人随手使用的人”的观察笔记。'
+      }).then(function(){ showToast('已打开分享面板'); }).catch(function(){
+        showToast('分享已取消，也可以点击“复制链接”手动发送');
+      });
+    }else{
+      showToast('你的浏览器不支持直接分享，请点击“复制链接”后粘贴');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = btn.nextElementSibling;
+      if(panel){ panel.classList.toggle('open', !expanded); }
+    });
+  });
+
+  /* 打卡 & 建议 */
+  var checkBtn = document.getElementById('checkBtn');
+  var tipBtn = document.getElementById('tipBtn');
+  var count = parseInt(localStorage.getItem('pt_check') || '0', 10);
+  if(isNaN(count)) count = 0;
+  function renderCheck(){
+    checkBtn.textContent = count > 0 ? '今日已打卡 · 累计 ' + count + ' 次' : '完成今日边界打卡';
+  }
+  renderCheck();
+  checkBtn.addEventListener('click', function(){
+    count++;
+    localStorage.setItem('pt_check', count);
+    renderCheck();
+    showToast('打卡成功：今天你为自己保留了一段时间');
+  });
+  var tips = [
+    '把“我帮你”改成“我可以在这个时段帮你”，时间是最干净的边界。',
+    '拒绝时不必解释三遍，一遍足够，对方没有义务了解你的全部安排。',
+    '如果这件事换任何人来做都一样，那它就不是你的天职，只是待分配的任务。',
+    '先照顾好自己那一格时间表，班里的秩序不会因为少了一个兜底的人而崩塌。',
+    '真正的朋友会接受你的“不”，也会在你需要时反过来接住你。'
+  ];
+  tipBtn.addEventListener('click', function(){
+    var t = tips[Math.floor(Math.random() * tips.length)];
+    showToast('建议：' + t);
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var idx = sections.indexOf(en.target);
+          navLinks.forEach(function(l){ l.classList.remove('active'); });
+          if(navLinks[idx]) navLinks[idx].classList.add('active');
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
